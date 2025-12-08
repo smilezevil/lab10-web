@@ -1,0 +1,65 @@
+@use '../utils/variables' as *;
+@use '../utils/mixins' as *;
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  padding-top: 80px;
+  background-color: $color-gray-light;
+
+  &__bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+  }
+
+  &__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  &__container {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-bottom: 3rem;
+    padding-top: 80px;
+    pointer-events: none;
+  }
+
+  &__content {
+    pointer-events: auto;
+    margin-bottom: -10px;
+  }
+
+  &__title {
+    font-size: 3rem;
+    line-height: 1;
+    font-weight: 600;
+    color: $color-text-main;
+    letter-spacing: -2px;
+    margin: 0;
+
+    @media (min-width: map-get($grid-breakpoints, md)) {
+      font-size: 56px;
+      max-width: 50%;
+    }
+
+    @media (min-width: map-get($grid-breakpoints, xl)) {
+      font-size: 56px;
+      max-width: 50%;
+    }
+  }
+}

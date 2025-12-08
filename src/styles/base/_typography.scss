@@ -1,5 +1,7 @@
+@use '../utils/variables' as *;
+
 *, html, body {
-  font-family: "Montserrat", sans-serif;
+  font-family: $font-main;
 }
 
 html {

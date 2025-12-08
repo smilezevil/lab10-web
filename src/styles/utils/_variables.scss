@@ -1,11 +1,16 @@
-$color-primary-darker: #2d2d2d;
-$color-primary-dark: #7c7575;
-$color-primary: #999;
-$color-primary-light: #e6e6e6;
-$color-primary-lighter: #fafafa;
+$color-black: #2D2D2D;
+$color-gray-light: #F8F8F8;
+$color-white: #FFFFFF;
+$color-text-muted: #999999;
+$color-bg-menu: #bbbaba;
 
-$text-color: #333;
-$font-main: 'Inter', system-ui, sans-serif;
+$color-text-main: $color-black;
+$color-bg-secondary: $color-gray-light;
+$font-main: 'Space Mono', monospace;
+
+$color-primary: #2d2d2d;
+$color-primary-light: lighten($color-primary, 10%);
+$text-color: $color-text-main;
 
 $grid-breakpoints: (
         xs: 0,

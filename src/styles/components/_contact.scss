@@ -1,0 +1,85 @@
+@use '../utils/variables' as *;
+@use '../utils/mixins' as *;
+
+.contact {
+  padding: 4rem 0 6rem;
+
+  &__title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    color: $color-text-main;
+
+    @media (min-width: map-get($grid-breakpoints, md)) {
+      font-size: 3rem;
+      margin-bottom: 4rem;
+    }
+  }
+
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+
+    @media (min-width: map-get($grid-breakpoints, md)) {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 20px;
+      align-items: start;
+    }
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+
+    @media (min-width: map-get($grid-breakpoints, md)) {
+      grid-column: span 6;
+    }
+
+    @media (min-width: map-get($grid-breakpoints, xl)) {
+      grid-column: span 5;
+    }
+
+    .contact__submit {
+      width: 100%;
+      margin-top: 1rem;
+      padding: 1.2rem;
+    }
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+
+    @media (min-width: map-get($grid-breakpoints, md)) {
+      grid-column: 8 / -1;
+      padding-top: 1rem;
+    }
+  }
+
+  &__block {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  &__label {
+    font-size: 0.9rem;
+    color: lighten($color-text-main, 40%);
+  }
+
+  &__value {
+    font-size: 1.1rem;
+    color: $color-text-main;
+    font-weight: 500;
+    font-family: $font-main;
+    line-height: 1.4;
+  }
+}
+
+textarea.input {
+  resize: vertical;
+  min-height: 150px;
+}
